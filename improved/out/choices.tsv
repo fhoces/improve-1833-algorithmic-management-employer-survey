@@ -1,0 +1,12 @@
+choice	options	chosen	why	place in the paper
+Firm counts behind the weights	source and year not stated in the paper	the user supplies them, one count per cell	the paper says only that the number of firms in each cell was used; Table A A.3 tells whether a source is the right one	PDF page 62
+Form of the weight	firms in the cell over interviews in the cell; another form	firms over interviews	the usual weight for a sample drawn by cell; the paper says only that weights were 'calculated by the number of firms' in each cell	PDF page 62
+Weights when no firm counts are at hand	weights in the OECD's file; fit to the margins of Table A A.3	both offered as switches, not the default	margins do not fix the 15 cells, so this can differ from the authors' weights	PDF pages 62 to 64
+Answer 'don't know' to a use case	counts as no; leaves the base	counts as no	the recode printed in the questionnaire: a non-adopter has no row equal to 1; switch dk	PDF page 68
+Base of Figure 2	firms with at least one tool; all firms	firms with at least one tool	the 15 drawn points add up to 100 in every country, not to the adoption rate of Figure 1; the note under the figure says 'averaging over all firms'; switch fig2_base	PDF page 22
+Partial interviews	kept; left out	left out	partial interviews appear only in the response rate; 6 047 is called the number of employers surveyed	PDF page 62
+A cell with firms and no interview	merge with a neighbour; leave out	left out, with a message in run.txt	the paper does not say; Japan has 40 interviews with large firms over five sectors	PDF page 64
+NACE section S (other services)	group 4; no group	group 4	in the text of Annex A and the quotas of the questionnaire; the notes of Tables A A.2 and A A.3 name other services and omit the letter S	PDF pages 62 and 64
+NACE sections T and U	-	the run stops	in no group of the paper	PDF page 62
+Averages over Europe and over the six countries	simple average of countries; by interviews	simple average	stated under Table A A.1 and confirmed by the totals of Table A A.3	PDF page 63
+Shares by firm size over all countries	all interviews with equal country weights; average of six country shares	all interviews with equal country weights	as the totals of Table A A.3; the paper does not say	PDF page 28

@@ -1,0 +1,192 @@
+table,item,group,value,pdf_page
+TableA1,interviews,FR,1006.0,63
+TableA1,weighted percent,FR,16.67,63
+TableA1,interviews,DE,1010.0,63
+TableA1,weighted percent,DE,16.67,63
+TableA1,interviews,IT,1009.0,63
+TableA1,weighted percent,IT,16.67,63
+TableA1,interviews,JP,500.0,63
+TableA1,weighted percent,JP,16.67,63
+TableA1,interviews,ES,1006.0,63
+TableA1,weighted percent,ES,16.67,63
+TableA1,interviews,US,1516.0,63
+TableA1,weighted percent,US,16.67,63
+TableA1,interviews,ALL,6047.0,63
+TableA1,weighted percent,ALL,100.0,63
+TableA2,sector 1,FR,191.0,64
+TableA2,sector 1,DE,213.0,64
+TableA2,sector 1,IT,338.0,64
+TableA2,sector 1,JP,90.0,64
+TableA2,sector 1,ES,210.0,64
+TableA2,sector 1,US,196.0,64
+TableA2,sector 1,ALL,1238.0,64
+TableA2,sector 2,FR,106.0,64
+TableA2,sector 2,DE,74.0,64
+TableA2,sector 2,IT,86.0,64
+TableA2,sector 2,JP,48.0,64
+TableA2,sector 2,ES,95.0,64
+TableA2,sector 2,US,129.0,64
+TableA2,sector 2,ALL,538.0,64
+TableA2,sector 3,FR,311.0,64
+TableA2,sector 3,DE,300.0,64
+TableA2,sector 3,IT,283.0,64
+TableA2,sector 3,JP,120.0,64
+TableA2,sector 3,ES,340.0,64
+TableA2,sector 3,US,480.0,64
+TableA2,sector 3,ALL,1834.0,64
+TableA2,sector 4,FR,298.0,64
+TableA2,sector 4,DE,240.0,64
+TableA2,sector 4,IT,212.0,64
+TableA2,sector 4,JP,95.0,64
+TableA2,sector 4,ES,249.0,64
+TableA2,sector 4,US,408.0,64
+TableA2,sector 4,ALL,1502.0,64
+TableA2,sector 5,FR,100.0,64
+TableA2,sector 5,DE,183.0,64
+TableA2,sector 5,IT,90.0,64
+TableA2,sector 5,JP,147.0,64
+TableA2,sector 5,ES,112.0,64
+TableA2,sector 5,US,303.0,64
+TableA2,sector 5,ALL,935.0,64
+TableA2,size 1,FR,392.0,64
+TableA2,size 1,DE,403.0,64
+TableA2,size 1,IT,430.0,64
+TableA2,size 1,JP,271.0,64
+TableA2,size 1,ES,426.0,64
+TableA2,size 1,US,923.0,64
+TableA2,size 1,ALL,2845.0,64
+TableA2,size 2,FR,238.0,64
+TableA2,size 2,DE,274.0,64
+TableA2,size 2,IT,287.0,64
+TableA2,size 2,JP,189.0,64
+TableA2,size 2,ES,262.0,64
+TableA2,size 2,US,448.0,64
+TableA2,size 2,ALL,1698.0,64
+TableA2,size 3,FR,376.0,64
+TableA2,size 3,DE,333.0,64
+TableA2,size 3,IT,292.0,64
+TableA2,size 3,JP,40.0,64
+TableA2,size 3,ES,318.0,64
+TableA2,size 3,US,145.0,64
+TableA2,size 3,ALL,1504.0,64
+TableA3,sector 1,FR,16.71,64
+TableA3,sector 1,DE,16.64,64
+TableA3,sector 1,IT,35.86,64
+TableA3,sector 1,JP,17.63,64
+TableA3,sector 1,ES,22.02,64
+TableA3,sector 1,US,9.26,64
+TableA3,sector 1,ALL,19.69,64
+TableA3,sector 2,FR,12.57,64
+TableA3,sector 2,DE,9.16,64
+TableA3,sector 2,IT,10.17,64
+TableA3,sector 2,JP,9.66,64
+TableA3,sector 2,ES,11.5,64
+TableA3,sector 2,US,9.19,64
+TableA3,sector 2,ALL,10.38,64
+TableA3,sector 3,FR,31.41,64
+TableA3,sector 3,DE,33.09,64
+TableA3,sector 3,IT,29.24,64
+TableA3,sector 3,JP,23.82,64
+TableA3,sector 3,ES,35.28,64
+TableA3,sector 3,US,35.47,64
+TableA3,sector 3,ALL,31.39,64
+TableA3,sector 4,FR,29.12,64
+TableA3,sector 4,DE,23.5,64
+TableA3,sector 4,IT,16.12,64
+TableA3,sector 4,JP,19.1,64
+TableA3,sector 4,ES,19.94,64
+TableA3,sector 4,US,26.18,64
+TableA3,sector 4,ALL,22.33,64
+TableA3,sector 5,FR,10.19,64
+TableA3,sector 5,DE,17.61,64
+TableA3,sector 5,IT,8.61,64
+TableA3,sector 5,JP,29.78,64
+TableA3,sector 5,ES,11.25,64
+TableA3,sector 5,US,19.9,64
+TableA3,sector 5,ALL,16.22,64
+TableA3,size 1,FR,64.79,64
+TableA3,size 1,DE,63.47,64
+TableA3,size 1,IT,65.96,64
+TableA3,size 1,JP,55.58,64
+TableA3,size 1,ES,66.62,64
+TableA3,size 1,US,60.62,64
+TableA3,size 1,ALL,62.84,64
+TableA3,size 2,FR,28.36,64
+TableA3,size 2,DE,29.87,64
+TableA3,size 2,IT,28.81,64
+TableA3,size 2,JP,37.24,64
+TableA3,size 2,ES,27.55,64
+TableA3,size 2,US,30.57,64
+TableA3,size 2,ALL,30.4,64
+TableA3,size 3,FR,6.86,64
+TableA3,size 3,DE,6.66,64
+TableA3,size 3,IT,5.23,64
+TableA3,size 3,JP,7.19,64
+TableA3,size 3,ES,5.83,64
+TableA3,size 3,US,8.8,64
+TableA3,size 3,ALL,6.76,64
+Figure1,any,FR,81.0,21
+Figure1,any,DE,78.0,21
+Figure1,any,IT,76.0,21
+Figure1,any,JP,40.0,21
+Figure1,any,ES,78.0,21
+Figure1,any,US,90.0,21
+Figure3,instruction,US,90.0,25
+Figure3,q4a_1,US,90.0,25
+Figure3,q4a_2,US,86.0,25
+Figure3,q4a_4,US,88.0,25
+Figure3,instruction,EU,69.0,25
+Figure3,q4a_1,EU,43.0,25
+Figure3,q4a_2,EU,47.0,25
+Figure3,q4a_4,EU,37.0,25
+Figure3,instruction,JP,25.0,25
+Figure3,q4a_1,JP,20.0,25
+Figure3,q4a_2,JP,12.0,25
+Figure3,q4a_4,JP,10.0,25
+Figure4,monitoring,US,90.0,26
+Figure4,q5a_2,US,88.0,26
+Figure4,q5a_1,US,86.0,26
+Figure4,q5a_3,US,72.0,26
+Figure4,q5a_4,US,55.0,26
+Figure4,q5a_7,US,33.0,26
+Figure4,q5a_6,US,31.0,26
+Figure4,q5a_5,US,15.0,26
+Figure4,monitoring,EU,67.0,26
+Figure4,q5a_2,EU,44.0,26
+Figure4,q5a_1,EU,40.0,26
+Figure4,q5a_3,EU,15.0,26
+Figure4,q5a_4,EU,6.0,26
+Figure4,q5a_7,EU,15.0,26
+Figure4,q5a_6,EU,5.0,26
+Figure4,q5a_5,EU,12.0,26
+Figure4,monitoring,JP,31.0,26
+Figure4,q5a_2,JP,19.0,26
+Figure4,q5a_1,JP,18.0,26
+Figure4,q5a_3,JP,7.0,26
+Figure4,q5a_4,JP,8.0,26
+Figure4,q5a_7,JP,7.0,26
+Figure4,q5a_6,JP,3.0,26
+Figure4,q5a_5,JP,9.0,26
+Figure5,evaluation,US,90.0,27
+Figure5,q6a_2,US,83.0,27
+Figure5,q6a_1,US,74.0,27
+Figure5,q6a_3,US,67.0,27
+Figure5,q6a_4,US,50.0,27
+Figure5,evaluation,EU,35.0,27
+Figure5,q6a_2,EU,13.0,27
+Figure5,q6a_1,EU,19.0,27
+Figure5,q6a_3,EU,4.0,27
+Figure5,q6a_4,EU,7.0,27
+Figure5,evaluation,JP,11.0,27
+Figure5,q6a_2,JP,5.0,27
+Figure5,q6a_1,JP,9.0,27
+Figure5,q6a_3,JP,1.0,27
+Figure5,q6a_4,JP,3.0,27
+Text,any,ALL,74,19
+Text,any,EU,79,18
+Text,ten or more tools,US,76,22
+Text,exactly one tool,JP,29,22
+Text,q5a_1,US,88,23
+Text,"any, size 3",ALL,76,28
+Text,"any, size 2",ALL,74,28
+Text,"any, size 1",ALL,74,28

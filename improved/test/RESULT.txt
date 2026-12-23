@@ -1,0 +1,24 @@
+Tests on made-up files, for execution only. No number from them is reported.
+passed	runs from the answers to the tables
+passed	Figure 1: the six planted adoption rates come back
+passed	the average over countries is a simple average
+passed	Table A A.3: the weighted percentages are the shares of firms
+passed	weights matter: the unweighted rate differs in at least one country
+passed	the seven screened rows are out
+passed	Figures 3 to 5: the 15 shares, United States and Japan
+passed	Figures 3 to 5: the overall share of each category
+passed	Figure 2: shares by number of tools among adopters
+passed	fig2_base=all: the 15 shares add up to the adoption rate
+passed	dk=exclude: a firm with no yes and a don't know leaves the base
+passed	weights=margins: Table A A.3 comes back for every country
+passed	weights=supplied: uses the column of the file
+passed	a cell without interviews is reported
+passed	stops: an empty answer in a complete interview
+passed	stops: a NACE section in no group
+passed	stops: an id twice
+passed	stops: a missing column
+passed	stops: weights=counts without firm counts
+passed	stops: an unknown switch
+passed	stops: a cell with interviews and no firm count
+passed	compare.py tells a match from a miss
+passed	compare.py runs on a result of run.py

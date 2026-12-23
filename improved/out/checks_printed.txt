@@ -1,0 +1,16 @@
+Checks of the paper's own numbers. No answer of the survey was used. Drawn values are measured on the vector figures.
+agree	Table A A.2: sectors and sizes add up to the interviews of Table A A.1, six countries and total	countries off: none
+agree	Table A A.1: countries add up to the total	6047 against 6047
+agree	Table A A.3: totals are simple averages of the countries	largest gap 0.005 points over 8 rows (rounding allows 0.010); by number of interviews it would be 0.97
+agree	Figure 1: each drawn bar is within 0.55 points of its label	FR 81.48 drawn, 81 printed; DE 78.21 drawn, 78 printed; IT 76.51 drawn, 76 printed; JP 40.24 drawn, 40 printed; ES 78.28 drawn, 78 printed; US 90.13 drawn, 90 printed
+agree	Europe, 79 in the text: average of the four drawn bars	78.62 from the bars, 78.25 from the rounded labels, 79 printed
+agree	Six countries, 74 in the text: average of the six drawn bars	74.14 from the bars, 73.83 from the labels, 74 printed
+agree	Figure 2 (PDF page 22): the 15 points of each country add up to 100, the sum when the shares are of the firms with at least one tool	FR 100.0; DE 100.1; IT 100.2; JP 100.1; ES 100.0; US 100.3
+DIFFER	Figure 2 (PDF page 22): the 15 points of each country add up to the adoption rate of Figure 1, the sum when the shares are of all firms	FR 100.0 against 81.5; DE 100.1 against 78.2; IT 100.2 against 76.5; JP 100.1 against 40.2; ES 100.0 against 78.3; US 100.3 against 90.1
+agree	76 percent of U.S. managers, ten or more tools (text, PDF page 22), against Figure 2, within one point	76.8 percent of the adopting firms, which is 69.0 percent of all U.S. firms; printed 76
+agree	29 percent of Japanese firms, one tool (text, PDF page 22), against Figure 2	29.2 percent of the adopting firms, which is 11.7 percent of all Japanese firms; printed 29
+agree	US: the share left for the tool that no figure prints (assign clients) lies between 0 and the share of all instruction tools	946 tools per 100 firms, 918 in the 14 printed shares, 28 left; upper limit 90. With Figure 2 read as shares of all firms: 134 left
+agree	EU: the share left for the tool that no figure prints (assign clients) lies between 0 and the share of all instruction tools	333 tools per 100 firms, 307 in the 14 printed shares, 26 left; upper limit 69. With Figure 2 read as shares of all firms: 116 left
+agree	JP: the share left for the tool that no figure prints (assign clients) lies between 0 and the share of all instruction tools	141 tools per 100 firms, 131 in the 14 printed shares, 10 left; upper limit 25. With Figure 2 read as shares of all firms: 221 left
+DIFFER	Box 1: 88 percent of U.S. employers monitor the completion of work activities	88 in Box 1, 86 in Figure 4; 88 is Figure 4's share for working time
+agree	No category of tools is used by more firms than 'at least one tool'	exceptions: none

@@ -1,0 +1,9 @@
+place	date	result
+DataCite (Harvard Dataverse, openICPSR, Zenodo, Dryad, figshare)	2026-12-23	no candidate
+GitHub, two repository searches and the three authors' names	2026-12-23	nothing
+Zenodo, search	2026-12-23	19 records, the 10 on the first page read, none of the authors
+Web search	2026-12-23	only the OECD's pages of the paper
+Publisher's support page	2026-12-22, in a browser	a technical report and an application form for the microdata; no data file, no code. The technical report was not read
+OSF	2026-12-22	title search, none of this study; not asked again on 2026-12-23 because it refuses scripts
+Harvard Dataverse	2026-12-22	refuses scripts; covered by DataCite
+Hugging Face, Crossref	2026-12-22	nothing
