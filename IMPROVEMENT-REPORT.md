@@ -5,8 +5,8 @@
 | Study | Algorithmic management in the workplace: New evidence from an OECD employer survey |
 | Authors | Anna Milanez, Annikka Lemmens and Carla Ruggiu, 2025 |
 | Version used | OECD Artificial Intelligence Papers No. 31, February 2025, the version that replaces the one of 6 February 2025, https://doi.org/10.1787/287c13c4-en |
-| Census score before | 3 of 7: code and data not published; the survey's microdata are given on application only |
-| Census score after | 4 of 7: code now exists, and it cannot run without the survey's answers; mark "our code" |
+| Census score before | 2 of 6: code and data not published; the survey's microdata are given on application only |
+| Census score after | 3 of 6: code now exists, and it cannot run without the survey's answers; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 3.14 dollars at API list prices: 1.87 for the searches, the code and its checks and 1.27 for the second check and this repository |
